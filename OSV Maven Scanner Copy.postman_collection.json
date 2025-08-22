@@ -1,0 +1,79 @@
+{
+	"info": {
+		"_postman_id": "93bb0996-aebe-4912-9990-a1e1de4f41af",
+		"name": "OSV Maven Scanner Copy",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29534193",
+		"_collection_link": "https://winter-comet-91632.postman.co/workspace/winter-comet-91632-Workspace~0a729239-7e59-4aab-ae17-bc6a4b3e645d/collection/29534193-93bb0996-aebe-4912-9990-a1e1de4f41af?action=share&source=collection_link&creator=29534193"
+	},
+	"item": [
+		{
+			"name": "Manual Scan",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8080/api/scan/manual",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"scan",
+						"manual"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Latest",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/scan/latest",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"scan",
+						"latest"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get History",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/scan/history",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"scan",
+						"history"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

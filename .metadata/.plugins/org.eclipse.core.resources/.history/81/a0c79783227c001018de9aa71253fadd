@@ -1,0 +1,23 @@
+
+# Spring Boot
+spring.application.name=osv-slack-scanner
+server.port=8080
+
+# Postgres (configure as needed)
+spring.datasource.url=jdbc:postgresql://localhost:5432/metron
+spring.datasource.username=postgres
+spring.datasource.password=12345678
+spring.jpa.hibernate.ddl-auto=create-drop
+spring.jpa.show-sql=false
+
+# OSV API URL
+osv.api.url=https://api.osv.dev/v1/query
+
+# Slack
+slack.bot.token=xoxb-9355100421527-9355136884487-WdA1d5T2Aiv2ZVG3FyvXFydg
+slack.user.id=U09AF2YEQBH
+slack.channel.id=C09B5LNCYGH
+
+
+# Scanner
+scanner.pom.path=./package.json

@@ -1,0 +1,5 @@
+com\example\osvscanner\controller\ScanController.class
+com\example\osvscanner\service\SlackService.class
+com\example\osvscanner\service\ScanService.class
+com\example\osvscanner\OsvSlackScannerRestApplication.class
+com\example\osvscanner\service\FileWatcherService.class

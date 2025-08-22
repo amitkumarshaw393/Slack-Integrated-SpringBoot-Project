@@ -1,0 +1,8 @@
+{
+  "name": "demo-node-project",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "4.17.2",
+    "lodash": "4.17.17"
+  }
+}

@@ -1,0 +1,46 @@
+package com.example.osvscanner.service;
+
+import org.springframework.stereotype.Service;
+
+import java.io.File;
+import java.io.IOException;
+import java.nio.file.Files;
+import java.time.Instant;
+import java.util.*;
+
+@Service
+public class ScanService {
+
+    private Map<String, Object> latest = new HashMap<>();
+    private final List<Map<String, Object>> history = new ArrayList<>();
+
+    public Map<String, Object> scanOnce() {
+        // For demo: simulate scan results
+        Map<String, Object> result = new HashMap<>();
+        result.put("timestamp", Instant.now().toString());
+
+        List<Map<String, Object>> processed = new ArrayList<>();
+        Map<String, Object> pkg = new HashMap<>();
+        pkg.put("package", "lodash");
+        pkg.put("version", "4.17.19");
+        pkg.put("vulnCount", 2);
+        processed.add(pkg);
+
+        result.put("processed", processed);
+        result.put("totalPackages", processed.size());
+        result.put("totalVulns", 2);
+
+        this.latest = result;
+        this.history.add(result);
+
+        return result;
+    }
+
+    public Map<String, Object> getLatestScan() {
+        return latest;
+    }
+
+    public List<Map<String, Object>> getHistory() {
+        return history;
+    }
+}

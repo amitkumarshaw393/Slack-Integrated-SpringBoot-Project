@@ -1,0 +1,9 @@
+server.port=8080
+
+# Slack integration (edit these)
+app.enableSlack=false
+slack.botToken=YOUR_SLACK_BOT_TOKEN
+slack.userId=YOUR_SLACK_USER_ID
+
+# Path to package.json
+app.packageJsonPath=./package.json
